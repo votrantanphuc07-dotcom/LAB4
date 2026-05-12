@@ -1,0 +1,3 @@
+﻿  Ctime.cpp
+D:\OOP\lab4\cau3\cau3\Ctime.cpp(13,25): warning C4244: '=': conversion from '__int64' to 'int', possible loss of data
+  cau3.vcxproj -> D:\OOP\lab4\cau3\x64\Debug\cau3.exe
